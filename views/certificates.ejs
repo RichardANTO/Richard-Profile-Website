@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Certificates</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css?v=3">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+  <%- include('partials/navbar') %>
+
+  <section class="content">
+    <h2>📜 My Certificates</h2>
+
+    <div class="cards">
+
+      <div class="card certificate-card">
+        <div class="card-content">
+          <h3>Certificate One</h3>
+          <iframe src="/uploads/Pdf/Free code camp certificate.pdf" width="100%"></iframe>
+          <p>Issued by FreeCodeCamp 🔥.</p>
+        </div>
+      </div>
+
+      <div class="card certificate-card">
+        <div class="card-content">
+          <h3>Certificate Two</h3>
+          <iframe src="/uploads/Pdf/Full Stack Developer.pdf" width="100%"></iframe>
+          <p>Issued by CloudLogic as a Full-Stack developer☁️.</p>
+        </div>
+      </div>
+
+      <div class="card certificate-card">
+        <div class="card-content">
+          <h3>Certificate Three</h3>
+          <iframe src="/uploads/Pdf/AWS Cloud Service.pdf" width="100%"></iframe>
+          <p>Issued by CloudLogic as AWS Cloud Services ☁️.</p>
+        </div>
+      </div>
+
+      <div class="card certificate-card">
+        <div class="card-content">
+          <h3>Certificate Four</h3>
+          <iframe src="/uploads/Pdf/Twilight internshipcertificate.pdf" width="100%"></iframe>
+          <p>Issued by Twilight as a Full-Stack developer.</p>
+        </div>
+      </div>
+
+      <div class="card certificate-card">
+        <div class="card-content">
+          <h3>Certificate Five</h3>
+          <iframe src="/uploads/Pdf/Python certification.pdf" width="100%"></iframe>
+          <p>Issued by Dynamic Networking as a Python Programmer🐍.</p>
+        </div>
+      </div>
+
+      <div class="card certificate-card">
+        <div class="card-content">
+          <h3>Certificate Six</h3>
+          <iframe src="/uploads/Pdf/Udemy Java.pdf" width="100%"></iframe>
+          <p>Issued by Udemy for Oracle Java SE 17.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer id="foot" class="footer">
+    <div class="footer-container">
+
+      <div class="footer-left">
+        <h3>Richard Antoine I</h3>
+        <p>Master's in Software Engineering & Digital Transformation</p>
+        <p>ESIGELEC, France</p>
+      </div>
+
+      <div class="footer-center">
+        <a href="https://github.com/RichardANTO" target="_blank" title="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="mailto:richyanto30@gmail.com" title="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+        <a href="tel:+330759288900" title="Phone">
+          <i class="fa-solid fa-phone"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/richard-antoine30789" target="_blank" title="LinkedIn">
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+      </div>
+
+      <div class="footer-right">
+        <p>Designed & Built with ❤️ by <strong>Richard Antoine</strong></p>
+        <p>© <span id="year"></span> All Rights Reserved.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script>
+    // Auto-update year
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+  <script src="/js/script.js"></script>
+</body>
+</html>
